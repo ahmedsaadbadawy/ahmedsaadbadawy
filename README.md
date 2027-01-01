@@ -1,8 +1,8 @@
 # Hi 👋 My name is Ahmed Saad Badawy
 
-## Flutter & Web Developer
+## Flutter & React Developer
 
-I'm a Flutter & Web Developer specializing in building scalable cross-platform mobile apps and modern web applications with clean, maintainable code using Clean Architecture, MVVM, and SOLID principles. Currently working full-time at Jadara IT in Al-Mansoura, Egypt, I contribute to production apps live on Google Play and the Apple App Store—including the Lost & Found Portal for the Riyadh Public Transport Network (Darb), the Zad Islamic app, and the Show Gym app. With strong experience in state management (Bloc, Cubit, Provider), Firebase, RESTful APIs, and React.js, I focus on delivering smooth, responsive user experiences while continuously sharpening my skills.
+I'm a Flutter & React Developer specializing in building scalable cross-platform mobile apps and modern web applications with clean, maintainable code using Clean Architecture, MVVM, and SOLID principles. Currently working full-time at Jadara IT in Al-Mansoura, Egypt, I contribute to production apps live on Google Play and the Apple App Store—including the Lost & Found Portal for the Riyadh Public Transport Network (Darb), the Zad Islamic app, and the Show Gym app. With strong experience in state management (Bloc, Cubit, Provider), Firebase, RESTful APIs, and React.js, I focus on delivering smooth, responsive user experiences while continuously sharpening my skills.
 
 * 🌍 I'm based in Egypt
 * ✉️ You can contact me at [ahmedsaadbadawy138@gmail.com](mailto:ahmedsaadbadawy138@gmail.com)
